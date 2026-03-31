@@ -1,0 +1,16 @@
+{
+  "name": "west-zombie-game-laya",
+  "version": "1.0.0",
+  "description": "Western Zombie Siege Game - LayaAir 2.x",
+  "main": "bin/index.html",
+  "scripts": {
+    "build": "layaairide-compile",
+    "start": "layaairide"
+  },
+  "devDependencies": {
+    "layaair-ts": "^2.12.0"
+  },
+  "keywords": ["game", "layaair", "zombie", "western"],
+  "author": "",
+  "license": "MIT"
+}
